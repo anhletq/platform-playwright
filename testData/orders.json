@@ -1,0 +1,18 @@
+[
+  {
+    "recipientName": "TC07 User",
+    "recipientPhone": "0912345678",
+    "address": "toa HITC, so 239 Xuan Thuy, Cau Giay, Ha Noi",
+    "paymentMethod": "cash",
+    "totalPrice": 899000,
+    "items": [
+      {
+        "productId": "6a7a9e86e2d153db06c00d90",
+        "name": "Đồng hồ thời trang",
+        "price": 899000,
+        "emoji": "⌚",
+        "quantity": 1
+      }
+    ]
+  }
+]
